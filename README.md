@@ -205,6 +205,7 @@ flowchart LR
 
 - Website: **[ideateam.dev](https://ideateam.dev)**
 - Upwork: **[Upwork profile](https://www.upwork.com/freelancers/~01a3b8632ae9ff238f)**
+- LinkedIn: **[IdeaTeam on LinkedIn](https://www.linkedin.com/company/idea-team-dev/)**
 - Product: **[idea-match.studio](https://idea-match.studio)**
 - Email: **[sales@ideateam.dev](mailto:sales@ideateam.dev)**
 
